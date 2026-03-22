@@ -1,0 +1,12 @@
+# Секреты
+.env
+*.local
+*.secret
+
+# Данные Docker (если используются bind mounts вместо named volumes)
+bookstack_data/
+bookstack_db_data/
+
+# OS
+.DS_Store
+Thumbs.db
